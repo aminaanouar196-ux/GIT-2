@@ -20,6 +20,6 @@ int x ;
 	printf("Entrez un entier positif :\n");
 	scanf("%ld",&n);
 	x = chiffre(nb);
-	printf("Le nombre des chiffres qui  composent le nombre est :%d\n",x);
+	printf("Le nombre des chiffres qui  composent le nombre %d est :%d\n",x,n);
 	return 0;
 }
