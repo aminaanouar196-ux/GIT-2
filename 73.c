@@ -5,6 +5,7 @@
 int nb ;
 long n ;
  printf("HEllo Amina !\n);
+	 printf ("fkbggo");
  int chiffre(){
  	long i ;
  	nb = 0 ;
