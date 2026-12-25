@@ -4,7 +4,7 @@
 
 int nb ;
 long n ;
- 
+ printf("HEllo Amina !\n);
  int chiffre(){
  	long i ;
  	nb = 0 ;
